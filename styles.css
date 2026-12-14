@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:light-dark(#FAFAF9,#14191F);--ink:light-dark(#1F2933,#F1F3F5);--soft:light-dark(#3E4C59,#CBD2D9);--card:light-dark(#FFFFFF,#1F2933);--line:light-dark(#E4E7EB,#323F4B);--coral:#E8604C;--coraltext:light-dark(#C2412D,#F48B7B);--deep:#1F2933}
+:root{color-scheme:light dark;--bg:light-dark(#F6F7FB,#0B1A30);--ink:light-dark(#16325C,#ECEFF6);--soft:light-dark(#34466A,#C9D3E6);--card:light-dark(#FFFFFF,#16325C);--line:light-dark(#D5DAE5,#20406F);--coral:#E8604C;--coraltext:light-dark(#C2412D,#F48B7B);--deep:#16325C}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Sora,system-ui,sans-serif;overflow-x:clip}
@@ -13,10 +13,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav{display:flex;gap:4px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}nav a[aria-current]{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600}.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-section{padding:72px 0}.dark{background:var(--deep);color:#F1F3F5}.dark p,.dark li{color:#CBD2D9}
+section{padding:72px 0}.dark{background:var(--deep);color:#ECEFF6}.dark p,.dark li{color:#C9D3E6}
 .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}.card p,.card li{color:var(--soft);font-size:15px}
 .lead{font-size:18px;color:var(--soft);max-width:62ch}
 ul.clean{margin:10px 0 0;padding-left:18px}ul.clean li{margin:4px 0}
-footer{background:var(--deep);color:#CBD2D9;padding:40px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#F48B7B}
+footer{background:var(--deep);color:#C9D3E6;padding:40px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#F48B7B}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
